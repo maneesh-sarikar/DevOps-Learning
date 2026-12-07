@@ -1,63 +1,49 @@
-# TaskFlow – DevOps Learning Roadmap
+# TaskFlow – Application Study Notes
  
 **Date:** 04-12-2026
  
 ## Objective
  
-Understand the TaskFlow three-tier containerized application and its underlying DevOps concepts through practical, step-by-step learning.
+Document the understanding of the TaskFlow three-tier containerized application, covering its architecture, container configuration, networking, storage, and essential Linux concepts in a structured sequence.
  
-## Learning Roadmap
- 
-We will study one topic at a time in the following order:
+## Study Sequence
  
 ### 1. Application Overview
- 
-- What TaskFlow does.
-- Technologies used in the application.
+- Application functionality and purpose.
+- Technology stack.
 - Frontend, backend, and database responsibilities.
  
 ### 2. Application Flowchart
- 
-- Understand the complete application architecture.
-- Follow the flow of requests between services.
-- Understand how the frontend communicates with the backend and database.
+- Overall application architecture.
+- Request flow between services.
+- Frontend, backend, and database communication.
  
 ### 3. Containerfile
- 
-- Understand the actual `Containerfile`.
-- Study each instruction line by line.
-- Understand how application images are built.
+- Containerfile structure and instructions.
+- Line-by-line configuration analysis.
+- Container image build process.
  
 ### 4. Compose.yaml
- 
-- Understand the actual `compose.yaml`.
-- Study services, configurations, ports, and dependencies.
-- Understand how multiple containers are orchestrated.
+- Service definitions and configurations.
+- Port mappings, environment variables, and dependencies.
+- Multi-container orchestration.
  
 ### 5. Container Networking
- 
-- Understand container networks.
-- Learn how frontend, backend, and database communicate.
-- Understand internal service communication.
+- Container network fundamentals.
+- Communication between services.
+- Internal networking and service discovery.
  
 ### 6. Volumes and Persistence
- 
-- Understand container volumes.
-- Learn how PostgreSQL stores persistent data.
-- Test data persistence across container restarts.
+- Container storage and volume management.
+- PostgreSQL data persistence.
+- Data retention across container restarts and recreation.
  
 ### 7. Linux Commands
+- Essential Linux commands.
+- File and directory operations.
+- Process management and permissions.
+- Commands relevant to container operations.
  
-- Learn essential Linux commands.
-- Understand commands used in container management.
-- Practice commands relevant to the project.
- 
-## Learning Approach
- 
-- One topic at a time.
-- Use the actual project files and configurations.
-- Understand concepts before executing commands.
-- Practice everything using Podman and Podman Compose.
+---
  
 **Project:** TaskFlow – Containerized Task Management Application
- 
