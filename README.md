@@ -22,3 +22,4 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [07 Dec 2026 - Building a Basic Kubernetes Cluster with kubeadm](./07-12-2026-kubernetes-cluster-kubeadm.md)
 * [08 Dec 2026 - DevOps Security: Container Hardening, Vault & Wazuh/Falco](./08-12-2026-devops-security-containers-vault-wazuh.md)
 * [08 Dec 2026 - DevOps Automation and Infrastructure as Code with Terraform](./08-12-2026-terraform-infrastructure-as-code.md)
+* [09 Dec 2026 - AWS Certified Solutions Architect Essentials & Cloud Architecture](./09-12-2026-aws-saa-essentials-architecture.md)
