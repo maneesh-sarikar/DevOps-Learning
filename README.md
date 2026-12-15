@@ -26,3 +26,4 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [10 Dec 2026 – AWS IAM, CloudShell & VPC Fundamentals](./10-12-2026-aws-iam-cloudshell-vpc-fundamentals.md)
 * [11 Dec 2026 – AWS IAM & VPC Hands-on Labs](./11-12-2026-aws-iam-vpc-hands-on-labs.md)
 * [14 Dec 2026 – AWS VPC Subnets, Routing, NACLs, Security Groups, VPC Peering, Network Gateways, Endpoints, PrivateLink & EC2 Overview](./14-12-2026-aws-vpc-peering-ec2.md)
+* [15 Dec 2026 – AWS EC2 Storage, Amazon EBS & EC2 Security Features](./15-12-2026-aws-ec2-ebs-security.md)
