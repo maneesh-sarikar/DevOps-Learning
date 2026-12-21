@@ -1,9 +1,7 @@
 # DevOps Learning Journey
-
 Daily learning updates, notes, and hands-on practice in DevOps.
 
 ## 🗓️ Daily Logs
-
 * [20 Nov 2026 – Linux Fundamentals](./20-11-2026-linux-fundamentals.md)
 * [23 Nov 2026 – Linux CLI Practice](./23-11-2026-linux-cli-practice.md)
 * [24 Nov 2026 – Semantic Versioning & Linux System Administration](./24-11-2026-semver-linux-sysadmin.md)
@@ -28,5 +26,6 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [14 Dec 2026 – AWS VPC Subnets, Routing, NACLs, Security Groups, VPC Peering, Network Gateways, Endpoints, PrivateLink & EC2 Overview](./14-12-2026-aws-vpc-peering-ec2.md)
 * [15 Dec 2026 – AWS EC2 Storage, Amazon EBS & EC2 Security Features](./15-12-2026-aws-ec2-ebs-security.md)
 * [16 Dec 2026 – AWS VPC, EC2, EBS & Instance Security Hands-on Labs (Modules 6–10)](./16-12-2026-aws-vpc-peer-ec2-endpoint.md)
- * [17 Dec 2026 – AWS Certified Solutions Architect (SAA-C03) Revision Notes (Modules 1–10)](17-12-2026-aws-saa-c03-modules-1-10-revision-notes.md)
-* [18 Dec 2026 – Setting Up a CI/CD Pipeline](18-12-2026-setting-up-ci-cd-pipeline.md)
+* [17 Dec 2026 – AWS Certified Solutions Architect (SAA-C03) Revision Notes (Modules 1–10)](./17-12-2026-aws-saa-c03-modules-1-10-revision-notes.md)
+* [18 Dec 2026 – Setting Up a CI/CD Pipeline](./18-12-2026-setting-up-ci-cd-pipeline.md)
+* [21 Dec 2026 – AWS EC2, Networking & S3](./21-12-2026-aws-ec2-networking-s3.md)
