@@ -1,7 +1,9 @@
 # DevOps Learning Journey
+
 Daily learning updates, notes, and hands-on practice in DevOps.
 
 ## 🗓️ Daily Logs
+
 * [20 Nov 2026 – Linux Fundamentals](./20-11-2026-linux-fundamentals.md)
 * [23 Nov 2026 – Linux CLI Practice](./23-11-2026-linux-cli-practice.md)
 * [24 Nov 2026 – Semantic Versioning & Linux System Administration](./24-11-2026-semver-linux-sysadmin.md)
@@ -30,4 +32,6 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [18 Dec 2026 – Setting Up a CI/CD Pipeline](./18-12-2026-setting-up-ci-cd-pipeline.md)
 * [21 Dec 2026 – AWS EC2, Networking & S3](./21-12-2026-aws-ec2-networking-s3.md)
 * [22 Dec 2026 – AWS Modules 15 to 16](./22-12-2026-aws-modules-15-to-16.md)
-* [23 Dec 2026 – AWS Amazon Route 53](./23-12-2026-aws-amazon-route-53.md).
+* [23 Dec 2026 – AWS Amazon Route 53](./23-12-2026-aws-amazon-route-53.md)
+* [24 Dec 2026 – AWS SAA-C03 Modules 10 to 13 Review](./24-12-2026-aws-modules-10-to-13-review.md)
+* [28 Dec 2026 – AWS SAA-C03 Core Services 3 Notes (Modules 18–23)](./28-12-2026-aws-saa-c03-modules-18-23.md)
