@@ -37,12 +37,13 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [23 Dec 2026 – AWS Amazon Route 53](./23-12-2026-aws-amazon-route-53.md)
 * [24 Dec 2026 – AWS SAA-C03 Modules 10 to 13 Review](./24-12-2026-aws-modules-10-to-13-review.md)
 * [28 Dec 2026 – AWS SAA-C03 Core Services 3 Notes (Modules 18–23)](./28-12-2026-aws-saa-c03-modules-18-23.md)
+* [01 Jan 2027 – AWS SAA-C03 Core Services Architecture: Flowchart & Real-World Analogy](./AWS_SAA_C03_Core_Services_Architecture_README.md)
 
 ---
 
 ## 📊 Summary & Progress Overview
 
-* **Total Study Logs:** 31 entries (20 Nov 2026 – 28 Dec 2026)
+* **Total Study Logs:** 32 entries (20 Nov 2026 – 01 Jan 2027)
 * **Core Focus Areas:** Linux Administration, Containerization (Docker & Kubernetes), CI/CD & Git Workflows, Infrastructure as Code (Terraform), Observability, DevSecOps, and AWS Cloud Architecture (SAA-C03).
 
 | Domain | Logs Count | Key Technologies & Concepts Covered |
@@ -51,7 +52,7 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 | **Containers & Orchestration** | 5 | Docker, Dockerfile, Docker Compose, Kubernetes (`kubeadm`) |
 | **CI/CD, Git & Code Quality** | 6 | GitLab CI/CD, GitFlow, Flake8, ESLint, SemVer |
 | **IaC, Security & Monitoring** | 3 | Terraform, Vault, Wazuh/Falco, Prometheus, Grafana, ELK |
-| **AWS Cloud (SAA-C03)** | 12 | IAM, VPC, EC2, EBS, S3, Route 53, Security Groups, NACLs (Modules 1–23) |
+| **AWS Cloud (SAA-C03)** | 13 | IAM, VPC, EC2, EBS, EFS, FSx, S3, Route 53, Security Groups, NACLs, Hybrid DNS, VPN/DX/TGW (Modules 1–23) |
 
 *(Note: Several multi-topic logs span more than one domain.)*
 
@@ -117,4 +118,5 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [23 Dec 2026 – AWS Amazon Route 53](./23-12-2026-aws-amazon-route-53.md)
 * [24 Dec 2026 – AWS SAA-C03 Modules 10 to 13 Review](./24-12-2026-aws-modules-10-to-13-review.md)
 * [28 Dec 2026 – AWS SAA-C03 Core Services 3 Notes (Modules 18–23)](./28-12-2026-aws-saa-c03-modules-18-23.md)
+* [01 Jan 2027 – AWS SAA-C03 Core Services Architecture: Flowchart & Real-World Analogy](./AWS_SAA_C03_Core_Services_Architecture_README.md)
 </details>
