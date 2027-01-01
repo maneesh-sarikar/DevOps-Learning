@@ -37,7 +37,7 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [23 Dec 2026 – AWS Amazon Route 53](./23-12-2026-aws-amazon-route-53.md)
 * [24 Dec 2026 – AWS SAA-C03 Modules 10 to 13 Review](./24-12-2026-aws-modules-10-to-13-review.md)
 * [28 Dec 2026 – AWS SAA-C03 Core Services 3 Notes (Modules 18–23)](./28-12-2026-aws-saa-c03-modules-18-23.md)
-* [01 Jan 2027 – AWS SAA-C03 Core Services Architecture: Flowchart & Real-World Analogy](./AWS_SAA_C03_Core_Services_Architecture_README.md)
+* [01 Jan 2027 – AWS SAA-C03 Core Services Architecture: Flowchart & Real-World Analogy](01-01-27-AWS_SAA_C03_Core_Services_Architecture_README.md)
 
 ---
 
@@ -118,5 +118,5 @@ Daily learning updates, notes, and hands-on practice in DevOps.
 * [23 Dec 2026 – AWS Amazon Route 53](./23-12-2026-aws-amazon-route-53.md)
 * [24 Dec 2026 – AWS SAA-C03 Modules 10 to 13 Review](./24-12-2026-aws-modules-10-to-13-review.md)
 * [28 Dec 2026 – AWS SAA-C03 Core Services 3 Notes (Modules 18–23)](./28-12-2026-aws-saa-c03-modules-18-23.md)
-* [01 Jan 2027 – AWS SAA-C03 Core Services Architecture: Flowchart & Real-World Analogy](./AWS_SAA_C03_Core_Services_Architecture_README.md)
+* [01 Jan 2027 – AWS SAA-C03 Core Services Architecture: Flowchart & Real-World Analogy](./01-01-27-AWS_SAA_C03_Core_Services_Architecture_README.md)
 </details>
