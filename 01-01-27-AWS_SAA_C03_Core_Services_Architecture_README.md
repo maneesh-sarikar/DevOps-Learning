@@ -117,7 +117,7 @@ flowchart TD
 
         EC2 <-->|Block I/O| EBS
         EC2 <-->|Temp Cache| InstStore
-        EC2 <-->|NFS v4.1 (Port 2049)| EFS
+        EC2 <-->|"NFS v4.1 (Port 2049)"| EFS
         EC2 <-->|SMB / Lustre / ZFS| FSx
     end
 
@@ -126,6 +126,7 @@ flowchart TD
     VPCE -->|AWS Private Backbone| S3
     EBS -.->|Automated Backups| S3
     FSx -.->|Data Integration & Backups| S3
+
     PeerVPC(["🔗 Peered VPC<br/>(Non-Transitive, Non-Overlapping CIDR)"]):::vpc <-->|VPC Peering| VPC
     Outposts(["🏭 AWS Outposts<br/>(On-Prem Rack/Server)"]):::compute <-->|Extends AWS Region| VPC
 ```
